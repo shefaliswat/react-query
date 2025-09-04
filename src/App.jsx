@@ -1,7 +1,7 @@
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import "./App.css";
-import { Todos } from "./Todos";
+import { MainPage } from "./MainPage";
 
 function App() {
   // Create a client
@@ -11,7 +11,7 @@ function App() {
     // Provide the client to your App
     <QueryClientProvider client={queryClient}>
       <ReactQueryDevtools initialIsOpen={false} />
-      <Todos />
+      <MainPage />
     </QueryClientProvider>
   );
 }
